@@ -1,0 +1,51 @@
+/*اعدادات الخط و الالوان العامه */
+body{
+    margin:0;
+    padding:0;
+    font-family:'arial',sans-serif;
+    background-color:#ffffff; /*the white for background*/
+    color:#333333:/*the color for text*/
+    direction:rtl;
+}
+navbar.{
+    background:linear-gradient(90deg,#4b0082,#0000fg);/*تدرج بين البنفسجي و الازرق*/
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:4px solid#ff69b4;
+}
+logo.{
+    font-size:35px;
+    font-weight:bold;
+    color:#ff69b4;/*وردي*/
+    text-shadow:2px 2px#6e14d4;/*ظل للشعار بالاسود*/
+}
+nav-links{
+    list-style:none;
+    display:flex;
+}
+nav-links li{
+    margin-right:20px;
+}
+nav-links a{
+    color:#6f6666:/*لون بالرمادي*/
+    text-decoration:none;
+    font-weight:blod;
+}
+nav-links a:hover{
+    color: #3a3838;
+
+}
+#btm{
+    background-color:#8e178c
+    color white;
+    border:2px solid #ff69b4;
+    padding:10px 30px;
+    border-radius: 20px;
+    cursor:pointer;
+}
+#btm:hover{
+    background-color: #df8db6;
+    collor:#0000;
+}
